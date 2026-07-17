@@ -97,6 +97,8 @@ Future Improvements:
 - Deploy an interactive dashboard.
 - Develop a web application for HR analytics.
 - Perform feature engineering for improved predictions.
+- Open In Google Colab:
+-  [Open In Google Colab](https://colab.research.google.com/drive/1ZG9ll9FLcuWcWj835C-a_HZlL6BL2Ks7?usp=sharing)
   
 Author:
 HariHaran
